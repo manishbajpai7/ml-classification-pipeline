@@ -1,0 +1,13 @@
+data:
+  input_path: data/train.csv
+  target_column: label
+  numeric_columns: [f1, f2, f3]
+  categorical_columns: [cat1]
+
+split:
+  test_size: 0.2
+  random_state: 42
+
+model:
+  cv_folds: 5
+  scoring: accuracy
